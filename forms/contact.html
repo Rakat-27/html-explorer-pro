@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page | Accessible Version</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Home</a> |
+            <a href="contact.html">Contact Us</a> |
+            <a href="../sitemap.html">Sitemap</a>
+        </nav>
+        <h1>User Information</h1>
+        <hr>    
+    </header>
+    <main>
+        <form action="success.html">
+            <input type="hidden" name="form_id" value="101">
+            
+            <fieldset>
+                 <legend>Basic Info</legend>
+                 <p>
+                    <label for="full_name">Name:</label><br>
+                    <input type="text" id="full_name" name="user_name" placeholder="Full Name" maxlength="20" required>
+                </p>
+
+                <p>
+                    <label for="email_addr">Email:</label><br>
+                    <input type="email" id="email_addr" name="user_email" placeholder="Email Address" required>
+                </p>
+
+                <p>
+                    <label for="pass">Password:</label><br>
+                    <input type="password" id="pass" name="user_password" pattern=".{6,}" placeholder="6+ characters" required>
+                </p>
+            </fieldset>
+
+            <br>
+            
+            <fieldset>
+                <legend>Other Info</legend>
+                <p>
+                    <label for="file_up">Upload File:</label><br>
+                    <input type="file" id="file_up" name="user_file">
+                </p>
+
+                <p>
+                    <label for="date_in">Date:</label>
+                    <input type="date" id="date_in" name="user_date">
+                    
+                    <label for="time_in">Time:</label>
+                    <input type="time" id="time_in" name="user_time">
+                </p>
+
+                <p>
+                    <label for="range_in">Range (1 to 10):</label><br>
+                    1 <input type="range" id="range_in" name="user_level" min="1" max="10"> 10
+                </p>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Choices & Status</legend>
+                <p>
+                    <label>Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="male"> 
+                    <label for="male">Male</label>
+                    
+                    <input type="radio" id="female" name="gender" value="female"> 
+                    <label for="female">Female</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="agree_terms" name="agree" required> 
+                    <label for="agree_terms">I agree to all terms</label>
+                </p>
+
+                <p>
+                    <label for="ref">Reference Code (Read-Only):</label><br>
+                    <input type="text" id="ref" name="ref_code" value="HTML2025" readonly>
+                </p>
+            </fieldset>
+            
+            <br>
+            <button type="submit">Submit</button>
+            <button type="reset" aria-label="Clear all fields">Clear</button>
+        </form>
+    </main>
+    <hr>
+    <footer>
+        <p><small>&copy; 2025 | HTML Explorer Pro</small></p>
+    </footer>
+</body>
+</html>

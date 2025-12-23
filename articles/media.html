@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Elements | HTML Explorer Pro</title>
+</head>
+<body>
+    <header>
+        <h2>Working with Media (Audio and Video)</h2>
+         
+        <hr>
+    </header>
+    <main>
+        <article>
+            <section>
+                <h2>Introduction to HTML Media</h2>
+                <p>HTML5 introduced native support for multimedia without needing extra plugins.
+                    It is <mark>revolutionary</mark> for web accessibility.
+                </p>
+
+                <blockquote>
+                    "The web is now a multimedia platform where video and audio are first-class citizens."
+                    <cite>— MDN Web Docs</cite>
+                </blockquote>
+            </section>
+
+            <hr>
+
+            <section>
+                <h2>Audio Implementation</h2>
+                <p>Listen to the local audio file from the assets folder:</p>
+                <audio controls>
+                    <source src="../assets/audio/audiofile" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </section>
+
+            <hr>
+
+            <section>
+                <h2>Video Implementation</h2>
+                <p>Watch the local video file with a poster image:</p>
+                <video width="640" height="360" controls poster="../assets/images/html5.png">
+                    <source src="../assets/video/videofile" type="video/mp4">
+                    <track src="../assets/video/subtitles.vtt" kind="subtitles" srclang="en" label="English">
+                    Your browser does not support the video tag.
+                </video>
+            </section>
+
+            <hr>
+
+            <section>
+                <h2>Learning Resources</h2>
+                <p>Video Tutorial: <a href="https://www.youtube.com/watch?v=6W6GLcu4xVI">Media Tag Tutorial</a></p>
+                <p>Web Docs: <a href="https://www.w3schools.com/html/html_media.asp">W3Schools Documentation</a></p>
+            </section>
+        </article>
+    </main>
+
+    <br>
+    <hr>
+    <footer>
+        <a href="index.html">Back to Article page</a> |
+        <a href="../index.html">Back to Homepage</a> |
+        <a href="../sitemap.html">SiteMap</a>
+        <p><small>&copy; 2025 HTML Explorer Pro</small></p>
+    </footer>
+</body>
+</html>
